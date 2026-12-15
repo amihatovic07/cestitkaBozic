@@ -1,10 +1,44 @@
 <!DOCTYPE HTML>
 <html lang="hr">
     <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="./static/main.css">
     </head>
     <body>
+        
+
+
+<div class="letter-scene" id="letterScene">
+    <button
+        id="letterToggle"
+        class="letter"
+        type="button"
+        aria-expanded="false"
+        aria-label="Otvori božićno pismo"
+    >
+        <span class="envelope">
+            <span class="envelope-back"></span>
+
+            <span class="letter-paper">
+                <span class="letter-message">
+                    <strong>Sretan Ti Božić!</strong>
+                    <span class="porukaZaCuru"></span>
+                </span>
+            </span>
+
+            <span class="envelope-front"></span>
+            <span class="envelope-flap"></span>
+            <span class="envelope-seal">❄</span>
+        </span>
+    </button>
+</div>
+
+
         <canvas id="snow-canvas" aria-hidden="true"></canvas>
+        <canvas id="myCanvas" width="600" height="600" aria-label="Animirana ledena pahuljica"></canvas>
+        <script src="./static/letter.js"></script>
         <script src="./static/snow.js"></script>
+        <script src="./static/script.js"></script>
+        <script type="module" src="./static/graphicalAnimation.js"></script>
     </body>
 </html>

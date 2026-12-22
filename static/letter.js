@@ -117,3 +117,17 @@ if (
 ) {
     animateIdle();
 }
+
+const christmasMusic = document.getElementById("christmasMusic");
+
+christmasMusic.volume = 0.35;
+
+document.getElementById("letterToggle").addEventListener(
+    "click",
+    () => {
+        christmasMusic.play().catch(error => {
+            console.error("Greška reprodukcije:", error);
+        });
+    },
+    { once: true }
+);
